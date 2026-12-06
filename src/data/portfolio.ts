@@ -247,6 +247,12 @@ export const portfolioData: PortfolioData = {
   ],
   githubRepositories: [
     {
+      name: 'curriculo-lucas-alves-pereira',
+      url: 'https://github.com/luscaalvespereira/curriculo-lucas-alves-pereira',
+      description:
+        'Currículo Vitae interativo e verificável (https://curriculo-lucas-alves-pereira.vercel.app/) com modos ATS, Memorial Forense, gamificação e verificação oficial SIGAA/UFPE.',
+    },
+    {
       name: 'LEXORA-Compliance',
       url: 'https://github.com/luscaalvespereira/LEXORA-Compliance',
       description:
@@ -326,11 +332,16 @@ export const portfolioData: PortfolioData = {
       'HackaLab Glina 2026 | Desafio 07 — Compliance em português (Time Lexora)',
       'DevFest Recife 2026 | Google Developer Groups (GDG Recife)',
       'HackAPrompt 2.0 & DIO — Formação e Desafios em IAs Generativas',
-      'Aula Magna: Constituição e Povos Originários',
-      'Seminário: Diálogos interétnicos e interdisciplinares — visibilidade indígena nos campos da Antropologia e do Direito',
+      'Curso de Extensão: Minicurso de Litigância Estratégica Antirracista (PROEXC/UFPE, 2026)',
+      'Seminário: Neoconservadorismo, Democracia e Direitos Humanos (PROEXC/UFPE, 2026)',
+      'Curso de Extensão: Comunicação Não Violenta (CNV) na Prática Forense e Comunitária (PROEXC/UFPE, 2026)',
+      'Curso de Extensão: Metodologia da Pesquisa em Direito Internacional (PROEXC/UFPE, 2024)',
+      'Curso de Extensão: Justiça Indígena e Proteção Territorial (PROEXC/UFPE, 2024)',
+      'Curso de Extensão: Direito à Cidade, Propriedade e Moradia Popular (PROEXC/UFPE, 2024)',
+      'Aula Magna: Constituição, Direitos Étnicos e Povos Originários (FDR/UFPE)',
       'Seminário de Crítica Marxista da Faculdade de Direito do Recife',
       'Bell Hooks e a teoria feminista, com Kilza Pascoal',
-      'Escrita Científica com Inteligência Artificial',
+      'Escrita Científica e Raciocínio Computacional com Inteligência Artificial',
     ],
   },
   researchAndExtension: [
@@ -379,26 +390,34 @@ export const portfolioData: PortfolioData = {
     },
     {
       id: 'pesquisa-climatelaw',
-      title: 'Pesquisa PROPESQI/UFPE — CLIMATELAW (Mudanças Climáticas)',
-      period: '10/2024–08/2025',
+      title: 'Pesquisa PROPESQI/UFPE — CLIMATELAW (PIB1839-2024)',
+      period: '15/09/2024–31/08/2025',
       bullets: [
-        'Colaborador oficial na pesquisa "CLIMATELAW: o Direito como ferramenta de resiliência e adaptação a eventos meteorológicos e hidrológicos extremos sob os efeitos das mudanças climáticas."',
+        'Colaborador oficial na pesquisa "CLIMATELAW: o Direito como ferramenta de resiliência e adaptação a eventos meteorológicos e hidrológicos extremos sob os efeitos das mudanças climáticas" (Profa. Dra. Virgínia de Carvalho Leal · Código SIGAA: 6e58855dd8).',
       ],
     },
     {
       id: 'pesquisa-trab-tech',
-      title: 'Pesquisa PROPESQI/UFPE — Revolução Informacional e Direito do Trabalho',
-      period: '01/2025–10/2026',
+      title: 'Pesquisa PROPESQI/UFPE — IA, Algoritmos e Direito do Trabalho (PIB2644-2025)',
+      period: '01/01/2025–31/12/2025',
       bullets: [
-        'Colaborador oficial na pesquisa "Impactos da Revolução Informacional e do Desenvolvimento Tecnológico no Direito do Trabalho".',
+        'Colaborador oficial na pesquisa "Impactos da Revolução Informacional e do Desenvolvimento Tecnológico no Direito do Trabalho" (Prof. Dr. Carlo Cosentino da Silveira e Silva · Código SIGAA: ac5cdf8598).',
       ],
     },
     {
       id: 'pesquisa-historia-trab',
-      title: 'Pesquisa PROPESQI/UFPE — História do Direito Brasileiro do Trabalho',
-      period: '01/2025–10/2026',
+      title: 'Pesquisa PROPESQI/UFPE — Escola do Recife e Direito do Trabalho (PIB2630-2025)',
+      period: '01/01/2025–31/12/2025',
       bullets: [
-        'Colaborador oficial na pesquisa "No rastro da história do Direito Brasileiro do Trabalho: resgate e contemporaneidade dos pensamentos de Tobias Barreto de Menezes, Joaquim Pimenta e Luiz Pinto Ferreira".',
+        'Colaborador oficial na pesquisa "No rastro da história do Direito Brasileiro do Trabalho: resgate e contemporaneidade dos pensamentos de Tobias Barreto de Menezes, Joaquim Pimenta e Luiz Pinto Ferreira" (Prof. Dr. Hugo Cavalcanti Melo Filho · Código SIGAA: 6c9c79e75a).',
+      ],
+    },
+    {
+      id: 'pesquisa-ciani-dh',
+      title: 'Pesquisa FDR/UFPE — Direitos Humanos, Teoria Crítica e Relações Étnico-Raciais',
+      period: '2023–2024',
+      bullets: [
+        'Pesquisador colaborador sob coordenação da Profa. Dra. Ciani Sueli das Neves (DTGDDP/FDR/UFPE).',
       ],
     },
     {
@@ -442,6 +461,24 @@ export const portfolioData: PortfolioData = {
         'Acompanhamento de campo em comunidades periféricas e movimentos sociais',
         'Mapeamento de conflitos, defesa de direitos territoriais e estratégias extrajudiciais',
       ],
+    },
+    {
+      id: 'ext-doras',
+      title: 'Doras: Diálogos, Oportunidades, Raça e Acesso Social — PROEXC/UFPE',
+      period: '03/2026–02/2028',
+      bullets: ['Membro da equipe executora em projeto de extensão voltado às relações étnico-raciais, combate ao racismo estrutural e formação de lideranças no CCJ/UFPE.'],
+    },
+    {
+      id: 'ext-agroecologia',
+      title: 'Agroecologia, Soberania Alimentar e Direitos dos Povos Indígenas — PROEXC/UFPE',
+      period: '01/2026–12/2026',
+      bullets: ['Membro da equipe executora em pesquisa-ação com povos indígenas de Pernambuco (Xukuru, Kapinawá).'],
+    },
+    {
+      id: 'ext-sepex',
+      title: 'I SEPEX-FDR (Semana de Ensino, Pesquisa e Extensão)',
+      period: 'Abril de 2024',
+      bullets: ['Apresentador de trabalho científico sobre extensão universitária e acesso à justiça na Faculdade de Direito do Recife.'],
     },
     {
       id: 'asidh',
