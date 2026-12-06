@@ -101,96 +101,91 @@ export const portfolioData: PortfolioData = {
     name: 'Lucas Alves Pereira',
     subtitle: 'Direito, pesquisa e tecnologia.',
     identification:
-      'Bacharel em Direito pela UFPE | Experiência jurídica e informática — Recife, Pernambuco, Brasil',
+      'Bacharel em Direito pela UFPE | Pesquisa, IA aplicada e desenvolvimento — Recife, Pernambuco, Brasil',
     presentation:
-      'Bacharel em Direito pela Universidade Federal de Pernambuco, com experiência em instituições públicas, pesquisa e extensão universitária, suporte em informática e utilização de sistemas jurídicos.',
+      'Bacharel em Direito pela Universidade Federal de Pernambuco, com experiência em instituições públicas, pesquisa científica (PIBIC), extensão universitária, desenvolvimento de software, agentes de IA e inovação em hackathons.',
     githubUrl: 'https://github.com/luscaalvespereira',
   },
   about:
-    'Sou Lucas Alves Pereira, graduado em Direito pela Universidade Federal de Pernambuco, na Faculdade de Direito do Recife, em 2026. Minha trajetória inclui estágios no Ministério Público de Pernambuco, na Procuradoria Geral do Estado, na Defensoria Pública e na Prefeitura do Recife, com atividades de pesquisa, redação jurídica, organização documental e acompanhamento processual. Na UFPE, também atuei em monitorias, projetos de extensão, adaptação de materiais acessíveis e suporte no Laboratório de Informática da Faculdade de Direito do Recife. Essas experiências aproximam minha formação jurídica do uso de ferramentas digitais e da organização da informação.',
+    'Sou Lucas Alves Pereira, bacharel em Direito pela Universidade Federal de Pernambuco (Faculdade de Direito do Recife, colação de grau em 29 de julho de 2026), com disciplinas isoladas cursadas como Aluno Especial no Programa de Pós-Graduação em Direito da UFPE (PPGD, 2024.2, CR 4.0) e estudos interdisciplinares em Oceanografia (UFPE) e Gestão Ambiental (IFPE). Minha trajetória combina estágios em instituições públicas — Ministério Público de Pernambuco, Procuradoria Geral do Estado, Defensoria Pública, Prefeitura do Recife e Programa Vivências SAJ da Presidência da República — com quatro monitorias oficiais na UFPE, três projetos de pesquisa registrados na PROPESQI/UFPE, extensão universitária, adaptação de materiais acessíveis e suporte no Laboratório de Informática da FDR. Na tecnologia, desenvolvo soluções em TypeScript, React, Next.js e Python voltadas a compliance, inteligência territorial, automação jurídica, economia circular (ReCircuito) e agentes de IA, tendo conquistado o 2º lugar no Ideathon P&D 2026 (CapibaQuest) e desenvolvido o Lexora Compliance no HackaLab Glina 2026.',
   experiences: [
     {
       id: 'mppe',
       institution: 'Ministério Público de Pernambuco',
-      role: 'Estagiário',
+      role: 'Estagiário Jurídico',
       badgeType: 'Estagiário',
-      period: '2025–2026',
+      period: '04/2025–07/2026',
       bullets: [
         'Atuação na Central de Inquéritos da Capital, junto à 53ª Promotoria de Justiça Criminal',
-        'Assessoria técnico-jurídica sob supervisão',
-        'Apoio à análise de inquéritos policiais e à elaboração de peças processuais',
+        'Análise de procedimentos e inquéritos policiais sob supervisão do Dr. Sérgio Pereira e do Assessor Paulo Maranhão',
+        'Elaboração de minutas terminativas, interlocutórias e peças processuais de alta complexidade',
       ],
     },
     {
       id: 'pge-pe',
       institution: 'Procuradoria Geral do Estado de Pernambuco',
-      role: 'Estagiário',
+      role: 'Estagiário de Direito',
       badgeType: 'Estagiário',
-      period: '2023–2025',
+      period: '06/2023–04/2025',
       bullets: [
-        'Suporte técnico-jurídico',
+        'Suporte técnico-jurídico e processual no Contencioso Cível, sob auxílio da Dra. Inês Canavello',
         'Utilização do sistema SAJ Procuradorias',
-        'Gestão administrativa e acompanhamento de processos',
-        'Apoio ao contencioso cível e ao processamento de Requisições de Pequeno Valor',
+        'Gestão administrativa, acompanhamento de processos e elaboração de Requisições de Pequeno Valor (RPVs)',
       ],
     },
     {
       id: 'lab-info-fdr',
-      institution: 'Laboratório de Informática da FDR/UFPE',
+      institution: 'Laboratório de Informática da FDR/UFPE (LABIN)',
       role: 'Bolsista ProMulti',
       badgeType: 'Bolsista',
-      period: '2023–2025',
+      period: '03/2023–03/2025',
       bullets: [
-        'Suporte administrativo e técnico',
-        'Orientação a estudantes na utilização dos equipamentos',
-        'Configuração de acessos à rede',
-        'Apoio à gestão das ferramentas de informática do laboratório',
+        'Administração de hardware, software e redes',
+        'Suporte técnico e orientação a estudantes na utilização dos equipamentos',
+        'Configuração de acessos à rede e gestão de recursos tecnológicos do laboratório',
       ],
     },
     {
       id: 'dp-pe',
       institution: 'Defensoria Pública de Pernambuco',
-      role: 'Estagiário voluntário',
+      role: 'Estagiário Jurídico Voluntário',
       badgeType: 'Estagiário',
-      period: '2023',
+      period: '05/2023–07/2023',
       bullets: [
-        'Atuação no Núcleo da Fazenda Pública da Capital',
-        'Atendimento e escuta de cidadãos',
-        'Apoio à redução a termo de demandas',
-        'Organização documental e utilização do sistema SOLAR',
-        'Suporte à instrução probatória e à estruturação inicial de litígios, sob supervisão',
+        'Atuação no Núcleo da Fazenda Pública da Capital, sob supervisão da Dra. Juliana Paranhos',
+        'Atendimento consultivo e escuta de cidadãos',
+        'Triagem documental, redução a termo de demandas e utilização do sistema SOLAR',
+        'Suporte à instrução probatória e à estruturação inicial de litígios',
       ],
     },
     {
       id: 'bib-fdr',
-      institution: 'Biblioteca Setorial da Faculdade de Direito do Recife/UFPE',
-      role: 'Bolsista de apoio acadêmico',
+      institution: 'Biblioteca Setorial da FDR/UFPE — NACE & Projeto Memória',
+      role: 'Bolsista / Analista de Acessibilidade Digital',
       badgeType: 'Bolsista',
-      period: '2022',
+      period: '09/2022–11/2022',
       bullets: [
-        'Atuação vinculada ao Núcleo de Acessibilidade',
-        'Produção e adaptação de textos, livros, capítulos e artigos em formatos acessíveis',
-        'Utilização do ABBYY FineReader PDF',
-        'Edição de materiais para o acervo digital da Rede Brasileira de Estudos e Conteúdos Adaptados — REBECA',
+        'Atuação no Núcleo de Acessibilidade (NACE), sob supervisão de Ana Vieira, em cooperação com a REBECA/UFRN',
+        'Adaptação e edição de livros, capítulos e artigos em formatos acessíveis com ABBYY FineReader PDF',
+        'Apoio ao Projeto Memória junto ao acervo de obras raras da Biblioteca da FDR/UFPE',
       ],
     },
     {
       id: 'pref-recife',
       institution:
-        'Prefeitura do Recife — Secretaria de Infraestrutura e Habitação, Gerência Geral de Administração e Finanças',
-      role: 'Estagiário',
+        'Prefeitura do Recife — Secretaria de Infraestrutura e Habitação (GGAF)',
+      role: 'Estagiário / Analista Processual',
       badgeType: 'Estagiário',
-      period: '2022',
+      period: '05/2022–10/2022',
       bullets: [
-        'Apoio à redação de ofícios',
-        'Acompanhamento de processos judiciais e administrativos',
-        'Organização de documentos e arquivos',
+        'Análise de processos administrativos e fiscais junto ao gabinete da Conselheira Relatora Maria Santos',
+        'Elaboração de relatórios circunstanciados, ofícios e minutas de pareceres deliberativos',
         'Apoio à verificação de trâmites de licitações, contratações públicas e revisões administrativas',
       ],
     },
     {
       id: 'lab-oceanografia',
-      institution: 'Laboratório de Oceanografia Geológica da UFPE',
+      institution: 'Laboratório de Oceanografia Geológica da UFPE (LABOGEO)',
       role: 'Estagiário',
       badgeType: 'Estagiário',
       period: '2014–2017',
@@ -198,13 +193,13 @@ export const portfolioData: PortfolioData = {
     },
     {
       id: 'revista-to',
-      institution: 'Revista Tropical Oceanography/UFPE',
-      role: 'Editor e auxiliar de atualização de publicações',
+      institution: 'Revista Tropical Oceanography / UFPE',
+      role: 'Editor Assistente / Webmaster',
       badgeType: 'Editor',
       period: '2012–2014',
       bullets: [
-        'Apoio editorial e atualização de publicações da revista',
-        'Atuação junto ao professor José Zanon de Oliveira Passavante',
+        'Gerenciamento, revisão editorial e atualização de publicações do portal científico',
+        'Atuação junto ao Prof. Dr. José Zanon de Oliveira Passavante',
       ],
     },
   ],
@@ -214,26 +209,37 @@ export const portfolioData: PortfolioData = {
       items: ['PJe', 'SAJ', 'SAJ Procuradorias', 'SOLAR'],
     },
     {
-      title: 'Ferramentas digitais',
-      items: ['Microsoft Office', 'Canva', 'WordPress', 'ABBYY FineReader PDF'],
+      title: 'Desenvolvimento & Dados',
+      items: [
+        'TypeScript, React 19 & Next.js 16',
+        'Python & SQLite',
+        'PowerShell & Automação',
+        'Vite, Git, GitHub & Vercel',
+      ],
     },
     {
-      title: 'Experiência em informática',
+      title: 'IA, Inovação & Hardware',
       items: [
-        'Suporte a usuários',
-        'Orientação na utilização de equipamentos',
-        'Configuração de acessos à rede',
-        'Apoio à gestão de ferramentas de informática',
-        'Organização e cruzamento de informações',
-        'Produção e adaptação de materiais digitais acessíveis',
+        'Agentes de IA, RAG & MCP',
+        'Pipelines Neuro-Simbólicos & Legal Design (ISO 24495-1)',
+        'Computação Quântica (pyQPanda)',
+        'Arduino, Raspberry Pi & FFmpeg',
+      ],
+    },
+    {
+      title: 'Ferramentas & Acessibilidade',
+      items: [
+        'Microsoft Office, Canva & WordPress',
+        'ABBYY FineReader PDF & Materiais Acessíveis',
+        'Suporte a usuários e redes',
+        'Organização e cruzamento de dados',
       ],
     },
     {
       title: 'Competências jurídicas',
       items: [
-        'Pesquisa jurídica',
-        'Redação jurídica',
-        'Documentos jurídicos',
+        'Pesquisa e redação jurídica',
+        'Compliance & Governança',
         'Acompanhamento processual',
         'Organização documental',
       ],
@@ -241,30 +247,60 @@ export const portfolioData: PortfolioData = {
   ],
   githubRepositories: [
     {
+      name: 'LEXORA-Compliance',
+      url: 'https://github.com/luscaalvespereira/LEXORA-Compliance',
+      description:
+        'Assistente de compliance desenvolvido para o HackaLab Glina 2026 (Next.js 16, TypeScript, motor de regras determinístico, citações com versão vigente, abstenção segura e testes contra prompt injection).',
+    },
+    {
+      name: 'radar-tech-recife2.0',
+      url: 'https://github.com/luscaalvespereira/radar-tech-recife2.0',
+      description:
+        'Radar autônomo em Python com persistência SQLite e alertas via Telegram para monitoramento de editais, residências de software, bolsas e hackathons no ecossistema de Recife/PE.',
+    },
+    {
+      name: 'radarvagas-RECIFE',
+      url: 'https://github.com/luscaalvespereira/radarvagas-RECIFE',
+      description:
+        'Plataforma web de geointeligência hiperlocal para mapeamento de oportunidades de emprego no centro do Recife.',
+    },
+    {
+      name: 'ReCircuit',
+      url: 'https://github.com/luscaalvespereira/ReCircuit',
+      description:
+        'Aplicação para economia circular de lixo eletrônico (REEE) conectando catadores a makers, com protocolos seguros para baterias de lítio e registro na Solana Devnet.',
+    },
+    {
       name: 'Antigravidade-Bridge',
       url: 'https://github.com/luscaalvespereira/Antigravidade-Bridge',
       description:
-        'Extensão de navegador (Chrome MV3) com scripts PowerShell para sincronização via API do GitHub, conforme README público do projeto.',
-    },
-    {
-      name: 'PedagogoVision',
-      url: 'https://github.com/luscaalvespereira/PedagogoVision',
-      description:
-        'Aplicação web em Python/FastAPI descrita no README público como estúdio multimodal de transmutação de fotos de tarefas em documentos didáticos de leitura. Licença MIT.',
+        'Extensão de navegador (Chrome MV3) com scripts PowerShell para sincronização via API do GitHub.',
     },
     {
       name: 'nextjs-ai-chatbot',
       url: 'https://github.com/luscaalvespereira/nextjs-ai-chatbot',
       description:
-        'Instância do template Chat SDK (Next.js e AI SDK), criada a partir do modelo da Vercel, conforme metadados públicos do repositório.',
+        'Aplicação conversacional baseada no template Chat SDK (Next.js e Vercel AI SDK).',
+    },
+    {
+      name: 'luscaalvespereira.github.io',
+      url: 'https://github.com/luscaalvespereira/luscaalvespereira.github.io',
+      description:
+        'Código-fonte deste portfólio profissional em React, TypeScript e Vite publicado no GitHub Pages.',
     },
   ],
   education: {
     primary: [
       {
-        degree: 'Bacharelado em Direito',
-        institution: 'Universidade Federal de Pernambuco — Faculdade de Direito do Recife',
+        degree: 'Bacharelado em Direito (Colação em 29/07/2026)',
+        institution: 'Universidade Federal de Pernambuco — Faculdade de Direito do Recife (CCJ)',
         period: '2020–2026',
+      },
+      {
+        degree: 'Aluno Especial — Disciplinas Isoladas de Pós-Graduação em Direito (CR 4.0 · 90h)',
+        institution:
+          'PPGD/CCJ/UFPE (Transformações do Direito Público) — DI1085: Análise Crítica das Épocas Constitucionais, Manifestações Sociais e Controle de Constitucionalidade (60h, Nota A) e DI1096: Direito Comparado Decolonial — Diálogos Interculturais Brasil e Chile (30h, Nota A)',
+        period: '2024.2',
       },
       {
         degree: 'Ensino Médio',
@@ -275,14 +311,20 @@ export const portfolioData: PortfolioData = {
     nonCompleted: [
       {
         course: 'Oceanografia',
-        institution: 'Universidade Federal de Pernambuco',
+        institution:
+          'Universidade Federal de Pernambuco — estudos em ciências do mar com atuação prática no LABOGEO e na Revista Tropical Oceanography',
       },
       {
         course: 'Gestão Ambiental',
-        institution: 'Instituto Federal de Pernambuco',
+        institution:
+          'Instituto Federal de Pernambuco — estudos interdisciplinares e base técnica socioambiental',
       },
     ],
     complementary: [
+      'Ideathon P&D 2026 (2º Lugar — CapibaQuest) | 16º Congresso Brasileiro de P&D em Design (CESAR School / Porto Digital / SECTI-PE)',
+      'HackaLab Glina 2026 | Desafio 07 — Compliance em português (Time Lexora)',
+      'DevFest Recife 2026 | Google Developer Groups (GDG Recife)',
+      'HackAPrompt 2.0 & DIO — Formação e Desafios em IAs Generativas',
       'Aula Magna: Constituição e Povos Originários',
       'Seminário: Diálogos interétnicos e interdisciplinares — visibilidade indígena nos campos da Antropologia e do Direito',
       'Seminário de Crítica Marxista da Faculdade de Direito do Recife',
@@ -292,9 +334,98 @@ export const portfolioData: PortfolioData = {
   },
   researchAndExtension: [
     {
+      id: 'capibaquest-pd-2026',
+      title: 'Ideathon P&D 2026 — 2º Lugar com CapibaQuest',
+      period: 'Novembro de 2026',
+      bullets: [
+        'Conquista do 2º lugar no Ideathon do 16º Congresso Brasileiro de Pesquisa e Desenvolvimento em Design (CESAR School, SECTI-PE e Porto Digital, Recife/PE).',
+        'Desenvolvimento e apresentação final da solução CapibaQuest voltada aos desafios de inovação e sustentabilidade do edital P&D 2026.',
+      ],
+    },
+    {
+      id: 'hackalab-glina-2026',
+      title: 'HackaLab Glina 2026 — Lexora Compliance',
+      period: 'Dezembro de 2026',
+      bullets: [
+        'Desenvolvimento do sistema Lexora Compliance (Desafio 07 — Compliance em português) com pipeline neuro-simbólico, citações verificáveis e Legal Design (ISO 24495-1).',
+        'Avaliação automatizada com métricas, abstenção segura e testes de segurança contra prompt injection.',
+      ],
+    },
+    {
+      id: 'recircuito-produto',
+      title: 'ReCircuito (EcoHardware Link) — Produto em Desenvolvimento',
+      period: '2026 (em desenvolvimento)',
+      bullets: [
+        'Produto e protótipo em desenvolvimento voltado à mineração urbana e logística reversa de lixo eletrônico (REEE), conectando cooperativas, makers e instituições de ensino.',
+        'Arquitetura com rastreabilidade digital de lotes, aderência regulatória ambiental e integração com hardware embarcado (RP2040).',
+      ],
+    },
+    {
+      id: 'pesquisa-litigancia-climatica',
+      title: 'Pesquisa Jurídica Avançada — Litigância Climática e Governança Ambiental',
+      period: '2026',
+      bullets: [
+        'Projeto de pesquisa e sistematização teórico-empírica sobre litigância climática global, proteção constitucional ambiental e governança diante de eventos extremos.',
+      ],
+    },
+    {
+      id: 'pesquisa-superendividamento',
+      title: 'Pesquisa Jurídica Independente — Superendividamento e Proteção do Consumidor',
+      period: '2024',
+      bullets: [
+        'Projeto de pesquisa e estudo jurídico aprofundado sobre superendividamento, mínimo existencial e tratamento de vulnerabilidades consumeristas.',
+      ],
+    },
+    {
+      id: 'pesquisa-climatelaw',
+      title: 'Pesquisa PROPESQI/UFPE — CLIMATELAW (Mudanças Climáticas)',
+      period: '10/2024–08/2025',
+      bullets: [
+        'Colaborador oficial na pesquisa "CLIMATELAW: o Direito como ferramenta de resiliência e adaptação a eventos meteorológicos e hidrológicos extremos sob os efeitos das mudanças climáticas."',
+      ],
+    },
+    {
+      id: 'pesquisa-trab-tech',
+      title: 'Pesquisa PROPESQI/UFPE — Revolução Informacional e Direito do Trabalho',
+      period: '01/2025–10/2026',
+      bullets: [
+        'Colaborador oficial na pesquisa "Impactos da Revolução Informacional e do Desenvolvimento Tecnológico no Direito do Trabalho".',
+      ],
+    },
+    {
+      id: 'pesquisa-historia-trab',
+      title: 'Pesquisa PROPESQI/UFPE — História do Direito Brasileiro do Trabalho',
+      period: '01/2025–10/2026',
+      bullets: [
+        'Colaborador oficial na pesquisa "No rastro da história do Direito Brasileiro do Trabalho: resgate e contemporaneidade dos pensamentos de Tobias Barreto de Menezes, Joaquim Pimenta e Luiz Pinto Ferreira".',
+      ],
+    },
+    {
+      id: 'pibic-2025-2026',
+      title: 'PIBIC — Iniciação Científica em Direito Ambiental e Agroecologia (UFPE)',
+      period: '2025–2026',
+      bullets: [
+        'Pesquisa científica sobre Direito Ambiental, mudanças climáticas, racismo ambiental e agroecologia.',
+        'Elaboração de relatórios parciais/finais e Trabalho de Conclusão de Curso (TCC) aprovado em 2026.',
+      ],
+    },
+    {
+      id: 'mon-tcc',
+      title: 'Monitor Bolsista de Projeto de TCC (INT0067) — UFPE',
+      period: '2025.2 (144h)',
+      bullets: ['Monitoria bolsista coordenada pela Prof.ª Fabiola Albuquerque Lobo (CCJ/UFPE).'],
+    },
+    {
+      id: 'mon-dima',
+      title: 'Monitor de Direito Internacional do Meio Ambiente (PE506) — UFPE',
+      period: '2024.2–2025.1 (360h)',
+      bullets: ['Monitoria aprovada em processo seletivo em 2024.2 (216h) e 2025.1 (144h), sob coordenação da Prof.ª Virginia de Carvalho Leal.'],
+    },
+    {
       id: 'const-2',
-      title: 'Monitor de Direito Constitucional 2 — UFPE',
-      period: '2023–2024',
+      title: 'Monitor Bolsista de Direito Constitucional 2 — UFPE',
+      period: '2023.2 (216h)',
+      bullets: ['Monitoria bolsista coordenada pela Prof.ª Ciani Sueli das Neves (CCJ/UFPE).'],
     },
     {
       id: 'teoria-const',
@@ -304,12 +435,11 @@ export const portfolioData: PortfolioData = {
     {
       id: 'najup',
       title: 'NAJUP — Núcleo de Assessoria Jurídica Popular da FDR/UFPE',
-      period: '2023–2026',
+      period: '10/2023–07/2026',
       bullets: [
-        'Atendimento jurídico popular',
+        'Atendimento jurídico popular e mediação de conflitos',
         'Acompanhamento de campo em comunidades periféricas e movimentos sociais',
-        'Mapeamento de conflitos',
-        'Atividades relacionadas à defesa de direitos territoriais e à estruturação de litígios comunitários',
+        'Mapeamento de conflitos, defesa de direitos territoriais e estratégias extrajudiciais',
       ],
     },
     {
@@ -322,7 +452,7 @@ export const portfolioData: PortfolioData = {
       id: 'labadi',
       title: 'LABADI — Liga Acadêmica Brasileira de Antropologia e Direito Indígena',
       period: '2022–2026',
-      bullets: ['Participação como membro e atuação na coordenação, conforme currículo fornecido.'],
+      bullets: ['Membro e integrante da coordenação.'],
     },
     {
       id: 'menino-crescer',
@@ -339,11 +469,11 @@ export const portfolioData: PortfolioData = {
     {
       id: 'saj-presidencia',
       title:
-        'Programa Vivências SAJ 2025 — Secretaria de Assuntos Jurídicos da Presidência da República',
+        'Programa Vivências SAJ 2025 — Casa Civil da Presidência da República',
       period: 'Maio de 2025',
       bullets: [
-        'Participação em Brasília, em maio de 2025.',
-        'Atividades institucionais e formativas sobre atuação jurídica no Poder Executivo federal, políticas públicas, assessoramento jurídico governamental, acesso à justiça e direitos fundamentais.',
+        'Selecionado nacionalmente entre os 8 estudantes do Brasil para imersão em Brasília/DF.',
+        'Atividades institucionais sobre técnica legislativa, notas técnicas, pareceres, análise normativa, políticas públicas e governança federal.',
       ],
     },
   ],
@@ -366,7 +496,7 @@ export const portfolioData: PortfolioData = {
     institutionalEmail: 'lucas.alvespereira@ufpe.br',
     personalEmail: 'lucas.alves.pereira.icm.lp@gmail.com',
     githubUrl: 'https://github.com/luscaalvespereira',
-    linkedinUrl: 'https://www.linkedin.com/in/luscapereiraalves',
+    linkedinUrl: 'https://www.linkedin.com/in/lucas---alves---pereira',
     lattesUrl: 'http://lattes.cnpq.br/8090095802844326',
     citationName: 'PEREIRA, L. A.',
     lattesId: '8090095802844326',
