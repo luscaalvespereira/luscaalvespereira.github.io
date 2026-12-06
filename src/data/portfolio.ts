@@ -292,9 +292,10 @@ export const portfolioData: PortfolioData = {
   education: {
     primary: [
       {
-        degree: 'Bacharelado em Direito (Colação em 29/07/2026)',
-        institution: 'Universidade Federal de Pernambuco — Faculdade de Direito do Recife (CCJ)',
-        period: '2020–2026',
+        degree: 'Bacharelado em Direito (Colação em 29/07/2026 · MC 8,51 · CR 7,85)',
+        institution:
+          'Universidade Federal de Pernambuco — Faculdade de Direito do Recife (CCJ) · 4.140h integralizadas (240h de atividades autônomas, incluindo 45h de representação de turma e 79h de extensão)',
+        period: '2020.1–2026.1',
       },
       {
         degree: 'Aluno Especial — Disciplinas Isoladas de Pós-Graduação em Direito (CR 4.0 · 90h)',
